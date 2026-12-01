@@ -62,7 +62,6 @@ const nextConfig = (phase) => {
     },
     images: { 
       unoptimized: true,
-      domains: ["https://kkahub.github.io/kkaporfol"],
       minimumCacheTTL: 31536000 
     },
     env: {
@@ -79,7 +78,7 @@ const nextConfig = (phase) => {
 };
 
 const bundleAnalyzer = withBundleAnalyzer({
-  enabled: process.env.ANALYZE === 'true',
+  enabled: process.env.ANALYZE === 'true' || process.env.npm_lifecycle_event === 'analyze',
 });
 
 const defaultExport = (phase) => bundleAnalyzer(nextConfig(phase));

@@ -36,3 +36,6 @@ next-env.d.ts
 .vscode/settings.json
 
 yarn.lock
+
+.playwright-mcp/
+debug.log
