@@ -1,20 +1,11 @@
-# *
-User-agent: *
+User-Agent: *
 Allow: /
 Disallow: /ignore-pages
 
-# Googlebot
-User-agent: Googlebot
+User-Agent: Googlebot
+User-Agent: Yeti
 Allow: /
 Disallow: /api*/
 
-# Yeti
-User-agent: Yeti
-Allow: /
-Disallow: /api*/
-
-# Host
 Host: https://kkahub.github.io/kkaporfol
-
-# Sitemaps
 Sitemap: https://kkahub.github.io/kkaporfol/sitemap.xml

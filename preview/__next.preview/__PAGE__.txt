@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
-2:I[71754,["https://kkahub.github.io/kkaporfol/_next/static/chunks/5c2e95d148f57c0a.js","https://kkahub.github.io/kkaporfol/_next/static/chunks/42e5007aac5e6cd2.js","https://kkahub.github.io/kkaporfol/_next/static/chunks/c5725240e6cab3e4.js","https://kkahub.github.io/kkaporfol/_next/static/chunks/f84501e48bde9217.js","https://kkahub.github.io/kkaporfol/_next/static/chunks/f9b97f0f9786e436.js"],"default"]
-3:I[97367,["https://kkahub.github.io/kkaporfol/_next/static/chunks/87123bbc0e365894.js","https://kkahub.github.io/kkaporfol/_next/static/chunks/6461bdc055d8a8ad.js"],"OutletBoundary"]
+2:I[3651,["326","static/chunks/326-6e121826a0c7e4ff.js","500","static/chunks/500-945c9a94f48d6c54.js","517","static/chunks/app/preview/page-49be075aedba6237.js"],"default"]
+3:I[484,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"buildId":"-onviY9sd8Xk5lrpAfilz","rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"https://kkahub.github.io/kkaporfol/_next/static/chunks/f9b97f0f9786e436.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"roQiMPKh5beZmpNu6vPRW","rsc":["$","$1","c",{"children":[["$","$L2",null,{}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
 5:null

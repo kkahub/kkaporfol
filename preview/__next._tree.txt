@@ -1,3 +1,2 @@
-:HL["https://kkahub.github.io/kkaporfol/_next/static/chunks/8504061ac8e7cf2a.css","style"]
-:HC["https://kkahub.github.io",""]
-0:{"buildId":"-onviY9sd8Xk5lrpAfilz","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"preview","paramType":null,"paramKey":"preview","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+:HL["https://kkahub.github.io/kkaporfol/_next/static/css/a6c2f8b4b8f60848.css","style"]
+0:{"buildId":"roQiMPKh5beZmpNu6vPRW","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"preview","paramType":null,"paramKey":"preview","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

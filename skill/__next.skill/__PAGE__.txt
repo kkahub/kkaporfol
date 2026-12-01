@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
-2:I[67202,["https://kkahub.github.io/kkaporfol/_next/static/chunks/5c2e95d148f57c0a.js","https://kkahub.github.io/kkaporfol/_next/static/chunks/42e5007aac5e6cd2.js","https://kkahub.github.io/kkaporfol/_next/static/chunks/c5725240e6cab3e4.js","https://kkahub.github.io/kkaporfol/_next/static/chunks/f84501e48bde9217.js","https://kkahub.github.io/kkaporfol/_next/static/chunks/ea846f92b1a4cca0.js"],"default"]
-3:I[97367,["https://kkahub.github.io/kkaporfol/_next/static/chunks/87123bbc0e365894.js","https://kkahub.github.io/kkaporfol/_next/static/chunks/6461bdc055d8a8ad.js"],"OutletBoundary"]
+2:I[766,["326","static/chunks/326-6e121826a0c7e4ff.js","772","static/chunks/772-546a2dae925ed75a.js","572","static/chunks/app/skill/page-5ba65bb2a5249d30.js"],"default"]
+3:I[484,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"buildId":"-onviY9sd8Xk5lrpAfilz","rsc":["$","$1","c",{"children":[["$","section",null,{"id":"Skill","className":"skill","children":["$","div",null,{"className":"inner","children":["$","$L2",null,{}]}]}],[["$","script","script-0",{"src":"https://kkahub.github.io/kkaporfol/_next/static/chunks/ea846f92b1a4cca0.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"roQiMPKh5beZmpNu6vPRW","rsc":["$","$1","c",{"children":[["$","section",null,{"id":"Skill","className":"skill","children":["$","div",null,{"className":"inner","children":["$","$L2",null,{}]}]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
 5:null
